@@ -45,7 +45,6 @@
 - http://www.devdashboard.com/content/222/create-a-navigation-menu-with-bootstrap-tabs-modal-carousel-and-angular-js?utm_campaign=linkplug&utm_source=linkplug&utm_medium=linkplug&utm_content=linkplug&utm_term=linkplug
 - http://www.c-sharpcorner.com/uploadfile/65794e/web-api-with-angular-js/?utm_campaign=linkplug&utm_source=linkplug&utm_medium=linkplug&utm_content=linkplug&utm_term=linkplug
 - https://www.reddit.com/r/webdev/comments/483u9j/angularjs_for_complete_beginners/?utm_campaign=linkplug&utm_source=linkplug&utm_medium=linkplug&utm_content=linkplug&utm_term=linkplug
-- 
 
 ### Ejemplos
 
