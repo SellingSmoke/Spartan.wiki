@@ -29,7 +29,7 @@ Datos personales de la cuenta de usuario (nombre, correo, teléfono, foto de per
 Datos físicos del usuario: esto incluirá básicamente sexo, edad, peso y altura. Estas variables son las que podrían influir en los posibles algoritmos de la aplicación.
 
 # FUNCIONAMIENTO TEMPORAL DE LA APLICACIÓN:
-* 1) Como alumno recibo un correo de invitación para inscribirme en Spartan. Me la tendrá que haber enviado mi entrenador personal.
+* 1) Como alumno recibo un correo de invitación para inscribirme en Spartan. Me lo tendrá que haber enviado mi entrenador personal.
 * 2) Después del registro entro por primera vez en la app. Me da la bienvenida la página principal (la que será la futura página con el resumen de mis objetivos), invitándome a añadir mi primer objetivo. Todos aquellos que añada quedarán en estado de confirmación hasta que mi entrenador dé la aprobación.
 * 3) Mi entrenador, desde su cuenta, recibirá una notificación de mi registro y podrá asignarme los ejercicios y la dieta que considere más oportuna para que pueda cumplir mis objetivos. El plazo también lo marcará él.
 * 4) Según voy entrenando, alimento a la aplicación con mis progresos. Cada objetivo (recordemos, en la página principal aparecerá un resumen de cómo voy evolucionando en cada uno) permitirá expandir sus detalles para introducir los ejercicios completados. Si alguno no hubiese podido ser completado, se podrá también de forma directa marcar cuál ha sido la marca alcanzada y notificar si ha habido algún problema concreto.
