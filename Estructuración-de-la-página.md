@@ -25,11 +25,19 @@ Recurso que a su vez tendrá otros recursos:
 
 - El `Entrenador` recibirá dicha petición y añadirá los `Ejercicios` que vea convenientes (tablas, checkboxes, area de texto para indicaciones adicionales, etc).
 
+**NOTA:** El entrenador podrá eliminar dicho recurso si ve que no es consistente (OPCIONAL)
+
 #### CONSUMICIÓN DE RECURSO
 - El `Alumno` recibirá el `Ejercicio` y podrá interactuar con él (leyéndolo, añadiendo un comentario, rellenando ciertos campos, checkeando actividades completadas, introduciendo tiempos o número de repeticiones, etc).
 - El `Entrenador` podrá hacer un seguimiento de este recurso y de los datos que añada el alumno. 
 
 **NOTA:** Ambos `Usuarios`, por lo tanto, tendrán numerosos recursos `Ejercicio`, que en el caso del usuario serán los suyos propios, mientras que en el entrenador tendrá los de varios alumnos. El recurso es el mismo en cada lado de la relación, lo que cambia es la interacción permitida con el mismo.
+
+### ESQUEMA
+
+- META: Objetivo que quieres alcanzar
+- RECURSOS: Medio para alcanzar esa meta
+- FEEDBACK: Interacción con esos recursos (Rellenar campos, valida, etc)
 
 ### 2.3 Dietas
 Recurso que puede estar asignado a un ejercicio (pero no depende de él).
