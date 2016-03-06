@@ -35,13 +35,13 @@ Recurso que a su vez tendrá otros recursos:
 
 ### ESQUEMA
 
-- META: Objetivo que quieres alcanzar
-- RECURSOS: Medio para alcanzar esa meta
-- FEEDBACK: Interacción con esos recursos (Rellenar campos, valida, etc)
+- **META:** Objetivo que quieres alcanzar
+- **RECURSOS:** Medio para alcanzar esa meta
+- **FEEDBACK:**:Interacción con esos recursos (Rellenar campos, valida, etc)
 
 ### 2.3 Dietas
 Recurso que puede estar asignado a un ejercicio (pero no depende de él).
-**NOTA IMPORTANTE**: A primera vista va a resultar un recurso muy parecido a `Ejercicio`, pero al ser un formato muy concreto es importante que se tome como una entidad independiente.
+**NOTA IMPORTANTE:** A primera vista va a resultar un recurso muy parecido a `Ejercicio`, pero al ser un formato muy concreto es importante que se tome como una entidad independiente.
 
 #### GENERACIÓN DE RECURSO 
 - El `Alumno` solicitará una `Dieta` a partir de un formulario
@@ -95,5 +95,5 @@ Recurso que consistirá en un POST en el cual el `Entrenador` podrá publicar no
 
 - **Modelo** -> `Comentario`
 - **Estructura de datos** -> Registro simple (contenido, ID de que comenta)
-- **Relación con entidades** -> Un `Ejercicio`, una `Dieta` o una `Publicación` tendrán N `Comentarios`. Esto se gestionará en la base de datos con una tabla intermedia entre ambas entidades (discutir con Enrique, podría hacerse con una herencia de las tres entidades que las contienen - IDEA FELIZ UTÓPICA QUE FUNCIONA EL RAILS)
+- **Relación con entidades** -> Un `Ejercicio`, una `Dieta` o una `Publicación` tendrán N `Comentarios`. Esto se gestionará en la base de datos con una tabla intermedia entre ambas entidades (discutir con Enrique, podría hacerse con tres tablas de relaciones, una por entidad - IDEA FELIZ UTÓPICA QUE FUNCIONA EL RAILS)
 - **Vista** -> Junto a la entidad en cuestión.
