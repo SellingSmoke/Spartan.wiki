@@ -2,7 +2,7 @@
 
 ## META
 - id: NUM
-- tipo: NUM (1 - Adelgazar X Kg, 2 - Ganar X Kg, 3 - Correr X Km en Y minutos, 4 - Levantar X peso Y veces)
+- tipo: NUM (1 - Adelgazar X Kg, 2 - Ganar X Kg, 3 - Correr X Km en Y minutos, 4 - Levantar X peso en Y modalidad)
 - campoMeta1: NUM (Parametro X)
 - campoMeta2: NUM (Parametro Y)
 - tareas: ARRAY
