@@ -1,7 +1,7 @@
 **GENERAL:**
 
-- [ ] Modificar y mover el readme.md
-- [ ] Duplicar los datos del estático a Spring
+- [x] Modificar y mover el readme.md
+- [x] Duplicar los datos del estático a Spring
 
 **ALUMNO:**
 
