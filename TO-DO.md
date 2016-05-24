@@ -5,9 +5,9 @@
 
 **ALUMNO:**
 
-- [ ] Petición POST para crear una nueva META (Tras el formulario de meta, esta meta se le asignara como META actual)
-- [ ] Petición DELETE para borrar la META actual
-- [ ] Petición PUT para modificar una tarea
+- [x] Petición POST para crear una nueva META (Tras el formulario de meta, esta meta se le asignara como META actual)
+- [x] Petición DELETE para borrar la META actual
+- [x] Petición PUT para modificar una tarea
 
 **ENTRENADOR:**
 
