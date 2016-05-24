@@ -12,8 +12,8 @@
 **ENTRENADOR:**
 
 - [x] Petición GET para obtener todos los alumnos de un profesor
-- [x] Petición POST para asignar una nueva TAREA
-- [ ] Petición PUT para modificar una TAREA
+- [ ] Petición POST para asignar una nueva TAREA
+- [x] Petición PUT para modificar una TAREA
 - [ ] Petición POST y PUT para la DIETA
 
 **COMÚN:**
