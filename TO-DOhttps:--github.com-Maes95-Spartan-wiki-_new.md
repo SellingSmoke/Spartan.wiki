@@ -12,14 +12,14 @@
 **ENTRENADOR:**
 
 - [x] Petición GET para obtener todos los alumnos de un profesor
-- [ ] Petición POST para asignar una nueva TAREA
+- [x] Petición POST para asignar una nueva TAREA
 - [x] Petición PUT para modificar una TAREA
-- [ ] Petición POST y PUT para la DIETA
+- [x] Petición POST y PUT para la DIETA
 
 **COMÚN:**
 
 - [x] Petición POST para crear un nuevo COMENTARIO
-- [ ] Petición PUT para modificar la contraseña (Mirar como estan formulados los get/set con @JSONProperty)
-- [ ] Petición PUT para modificar el correo
+- [x] Petición PUT para modificar la contraseña (Mirar como estan formulados los get/set con @JSONProperty)
+- [x] Petición PUT para modificar el correo
 
 **NOTA:** Un alumno tiene una META y una lista de METAS (las completadas o canceladas). La meta individual sera la actual, la única meta con "active" a true.
