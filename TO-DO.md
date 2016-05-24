@@ -11,14 +11,14 @@
 
 **ENTRENADOR:**
 
-- [ ] Petición GET para obtener todos los alumnos de un profesor
-- [ ] Petición POST para asignar una nueva TAREA
+- [x] Petición GET para obtener todos los alumnos de un profesor
+- [x] Petición POST para asignar una nueva TAREA
 - [ ] Petición PUT para modificar una TAREA
 - [ ] Petición POST y PUT para la DIETA
 
 **COMÚN:**
 
-- [ ] Petición POST para crear un nuevo COMENTARIO
+- [x] Petición POST para crear un nuevo COMENTARIO
 - [ ] Petición PUT para modificar la contraseña (Mirar como estan formulados los get/set con @JSONProperty)
 - [ ] Petición PUT para modificar el correo
 
